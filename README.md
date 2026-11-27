@@ -2,8 +2,8 @@
 
 <div style="position: fixed; bottom: 10px; right: 10px; display: flex; gap: 8px;">
   <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/postgresql/postgresql-plain.svg" alt="PostgreSQL" height="32" width="32">
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@11.3.0/icons/microsoftexcel.svg" alt="Excel" height="32" width="32">
-  <img src="https://cdn.jsdelivr.net/npm/simple-icons@11.3.0/icons/powerbi.svg" alt="Power BI" height="32" width="32">
+  <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/java/java-original.svg" alt="Java" height="32" width="32">
+  <img src="https://cdn.jsdelivr.net/npm/devicon@latest/icons/spring/spring-original.svg" alt="Spring Boot" height="32" width="32">
 </div>
 
 ##
