@@ -11,7 +11,7 @@ Estudante de ADS (Estácio) e participante do programa **Hackers do Bem**. Foco 
 - Linux, redes e enumeração
 - OWASP Top 10 e segurança em APIs
 
-## 🛠️ Stack & Ferramentas
+## Stack & Ferramentas
 <div align="left">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux"/>
